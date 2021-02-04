@@ -1,0 +1,1 @@
+https://github.com/discourse/onebox/blob/master/spec/fixtures/googleplayapp.response
